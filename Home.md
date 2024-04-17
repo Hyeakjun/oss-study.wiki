@@ -13,11 +13,10 @@ Welcome to the oss-study wiki!
 * 용어1
 * 용어2
   * 용어2-1
+
 # 문서 링크
 [Test](https://github.com/ Hyeakjun/oss-study)
-
 [미생성 문서1](https://github.com/ Hyeakjun/oss-study/wiki/미생성)
-
 [[미생성 문서2]]
 
 
